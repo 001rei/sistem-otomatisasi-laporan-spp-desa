@@ -1,0 +1,26 @@
+{
+  "name": "laporan-desa-bidang-pemdes",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "react": "cd frontend && npm run dev",
+    "electron": "wait-on http://localhost:5173 && electron .",
+    "dev": "concurrently \"npm run react\" \"npm run electron\"",
+    "init-db": "node backend/database/initDb.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "electron": "^40.2.1",
+    "wait-on": "^9.0.3"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "fs-extra": "^11.3.3",
+    "pdf-lib": "^1.17.1"
+  }
+}
